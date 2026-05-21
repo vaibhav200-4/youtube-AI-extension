@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span class="icon">▶️</span>
+                <h1>YouTube AI</h1>
+            </div>
+            <p>Ask anything about this video</p>
+        </header>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <textarea id="question" 
+                      placeholder="Ask a question about this video..."
+                      maxlength="500"></textarea>
+        </div>
+
+        <!-- Ask Button -->
+        <button id="askBtn">
+            <span id="btnText">Ask AI</span>
+            <span id="loadingSpinner" class="spinner hidden"></span>
+        </button>
+
+        <!-- Answer Area -->
+        <div id="answerArea" class="answer-area hidden">
+            <div class="answer-header">
+                <strong>Answer</strong>
+                <button id="copyBtn" class="copy-btn">Copy</button>
+            </div>
+            <div id="answer" class="answer"></div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
