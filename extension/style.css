@@ -199,3 +199,31 @@ button#askBtn:hover {
 @keyframes spin {
     to { transform: rotate(360deg); }
 }
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.action-buttons button {
+    flex: 1;
+}
+
+button#summarizeBtn {
+    border: none;
+    border-radius: 12px;
+    background: var(--primary);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.action-buttons button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.answer {
+    white-space: pre-wrap;
+}

@@ -1,9 +1,9 @@
 venv/
+.venv/
 .env
-
 __pycache__/
-*.pyc
-
+*.py[cod]
+.pytest_cache/
 .vscode/
-
+.idea/
 node_modules/
